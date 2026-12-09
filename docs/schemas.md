@@ -8,7 +8,7 @@ how that data is sourced, merged, and consumed.
 
 ### 1. wirefilter (Rust FFI)
 
-[octorules-wirefilter](https://github.com/doctena-org/octorules-wirefilter) is a
+[octorules-wirefilter](https://github.com/doctena/octorules-wirefilter) is a
 **required dependency**. It provides the authoritative list of **field names**,
 **field types**, and **function names** — the same data Cloudflare's own engine
 uses to validate expressions — via `get_schema_info()`.
