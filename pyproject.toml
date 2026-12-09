@@ -41,9 +41,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/doctena-org/octorules-cloudflare"
-Repository = "https://github.com/doctena-org/octorules-cloudflare"
-Issues = "https://github.com/doctena-org/octorules-cloudflare/issues"
+Homepage = "https://github.com/doctena/octorules-cloudflare"
+Repository = "https://github.com/doctena/octorules-cloudflare"
+Issues = "https://github.com/doctena/octorules-cloudflare/issues"
 
 [project.entry-points."octorules.providers"]
 cloudflare = "octorules_cloudflare:CloudflareProvider"

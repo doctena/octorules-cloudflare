@@ -1,6 +1,6 @@
 # octorules-cloudflare
 
-Cloudflare provider for [octorules](https://github.com/doctena-org/octorules): manages 23 Cloudflare rule phases, custom rulesets, lists, Cloud Connector rules, Page Shield and alerting policies, and the zone settings sections (bot management, security, SSL/TLS, security.txt, managed transforms, and more) as YAML.
+Cloudflare provider for [octorules](https://github.com/doctena/octorules): manages 23 Cloudflare rule phases, custom rulesets, lists, Cloud Connector rules, Page Shield and alerting policies, and the zone settings sections (bot management, security, SSL/TLS, security.txt, managed transforms, and more) as YAML.
 
 ## Installation
 
@@ -9,7 +9,7 @@ pip install octorules-cloudflare
 ```
 
 This installs octorules (core), octorules-cloudflare, and
-[octorules-wirefilter](https://github.com/doctena-org/octorules-wirefilter)
+[octorules-wirefilter](https://github.com/doctena/octorules-wirefilter)
 (Rust FFI bridge to Cloudflare's wirefilter engine for authoritative expression
 parsing and full linter coverage).
 
@@ -115,9 +115,9 @@ For the full phase reference — execution order diagram, valid actions per phas
 
 ## Expression syntax
 
-Rule expressions use [Cloudflare's ruleset expression language](https://developers.cloudflare.com/ruleset-engine/rules-language/expressions/). Expressions are parsed by Cloudflare's actual wirefilter engine via [octorules-wirefilter](https://github.com/doctena-org/octorules-wirefilter) — a required dependency, installed automatically with `octorules-cloudflare` — providing authoritative type checking, field validation, and syntax verification.
+Rule expressions use [Cloudflare's ruleset expression language](https://developers.cloudflare.com/ruleset-engine/rules-language/expressions/). Expressions are parsed by Cloudflare's actual wirefilter engine via [octorules-wirefilter](https://github.com/doctena/octorules-wirefilter) — a required dependency, installed automatically with `octorules-cloudflare` — providing authoritative type checking, field validation, and syntax verification.
 
-> **Rule-level metadata:** All Cloudflare rules support the `octorules:` key for per-rule metadata — `ignored: true` to skip a rule during plan/sync, and `included`/`excluded` to restrict rules to specific providers. See [octorules core docs](https://github.com/doctena-org/octorules#rule-level-metadata) for syntax and examples.
+> **Rule-level metadata:** All Cloudflare rules support the `octorules:` key for per-rule metadata — `ignored: true` to skip a rule during plan/sync, and `included`/`excluded` to restrict rules to specific providers. See [octorules core docs](https://github.com/doctena/octorules#rule-level-metadata) for syntax and examples.
 
 ## Custom rulesets (account-level)
 
@@ -353,7 +353,7 @@ See [docs/lint/README.md](docs/lint/README.md) for the full rule reference.
 ## Development
 
 ```bash
-git clone git@github.com:doctena-org/octorules-cloudflare.git
+git clone git@github.com:doctena/octorules-cloudflare.git
 cd octorules-cloudflare
 python -m venv .venv
 source .venv/bin/activate
